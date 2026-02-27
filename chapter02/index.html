@@ -1,0 +1,2382 @@
+
+<!doctype html>
+<html lang="ko" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="실제 학교생활 상황에서 출발하여 NotebookLM을 자연스럽게 활용하는 힘을 기르는 체계적 가이드로, 초보자부터 숙련자까지 단계별로 성장할 수 있는 실습 중심 교육자료입니다.">
+      
+      
+        <meta name="author" content="Created with EduFlow">
+      
+      
+      
+        <link rel="prev" href="../chapter01/">
+      
+      
+        <link rel="next" href="../chapter03/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.3">
+    
+    
+      
+        <title>소스 올리기의 기술 - 좋은 재료가 좋은 결과를 만든다 - NotebookLM 완전 정복 - 고등학생을 위한 맞춤형 AI 학습 가이드</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+KR:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans KR";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/custom.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#chapter-02-" class="md-skip">
+          콘텐츠로 이동
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="상단/헤더">
+    <a href=".." title="NotebookLM 완전 정복 - 고등학생을 위한 맞춤형 AI 학습 가이드" class="md-header__button md-logo" aria-label="NotebookLM 완전 정복 - 고등학생을 위한 맞춤형 AI 학습 가이드" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            NotebookLM 완전 정복 - 고등학생을 위한 맞춤형 AI 학습 가이드
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              소스 올리기의 기술 - 좋은 재료가 좋은 결과를 만든다
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-purple"  aria-label="다크 모드로 전환"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="다크 모드로 전환" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="deep-purple"  aria-label="라이트 모드로 전환"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="라이트 모드로 전환" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="검색" placeholder="검색" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="검색">
+        
+        <button type="reset" class="md-search__icon md-icon" title="지우기" aria-label="지우기" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            검색 초기화
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="탭" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../chapter01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 1 - [1권] Part 1. NotebookLM 시작하기 - 첫걸음 떼기
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter05/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 2 - [1권] Part 2. 시험과 학습 - AI로 공부 효율 높이기
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter08/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 3 - [1권] Part 3. 과제와 프로젝트 - 결과물의 질을 높이다
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter11/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 4 - [2권] Part 4. 진로와 심화 탐색 - 나의 미래를 설계하다
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter14/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 5 - [2권] Part 5. 사고력과 표현력 - AI와 함께 생각을 키우다
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter19/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 6 - [2권] Part 6. 언어와 확장 - 세계로 시야를 넓히다
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="NotebookLM 완전 정복 - 고등학생을 위한 맞춤형 AI 학습 가이드" class="md-nav__button md-logo" aria-label="NotebookLM 완전 정복 - 고등학생을 위한 맞춤형 AI 학습 가이드" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    NotebookLM 완전 정복 - 고등학생을 위한 맞춤형 AI 학습 가이드
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 1 - [1권] Part 1. NotebookLM 시작하기 - 첫걸음 떼기
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 1 - [1권] Part 1. NotebookLM 시작하기 - 첫걸음 떼기
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NotebookLM이 뭐야? - AI 학습 도우미와의 첫 만남
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    소스 올리기의 기술 - 좋은 재료가 좋은 결과를 만든다
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    소스 올리기의 기술 - 좋은 재료가 좋은 결과를 만든다
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 이 장에서 배우는 것
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💡 왜 이걸 배우나요?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-source" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 1: 소스(Source)란 무엇인가?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 2: 업로드 가능한 소스 형식 총정리
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-vs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 3: 좋은 소스 vs 나쁜 소스
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 4: 주제별 노트북 구성 전략
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔨 따라하기: 나만의 학습 노트북에 소스 올려보기
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔨 따라하기: 나만의 학습 노트북에 소스 올려보기">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: 새 노트북 만들기 🆕
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-pdf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: PDF 소스 올리기 📄
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-url" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: 웹 URL 소스 올리기 🌐
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 4: 텍스트 직접 붙여넣기 📝
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 5: AI에게 질문해서 소스 활용 확인하기 🤖
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 6: 소스 품질 비교 실험 🔬
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📝 전체 실습 흐름 정리
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚠️ 자주 하는 실수
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="⚠️ 자주 하는 실수">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-pdf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실수 1: 스캔 PDF를 그대로 올리기 📸
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실수 2: 관련 없는 소스를 한 노트북에 섞기 🎲
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실수 3: 소스 개수 제한을 모르고 무한정 올리려 하기 📚
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실수 4: 소스를 올리고 확인하지 않기 👻
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ✅ 스스로 점검하기
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 더 해보기
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔗 다음 장으로
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI에게 질문하는 법 - 프롬프트 작성 기초
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    스튜디오 기능 한눈에 보기 - 9가지 출력의 세계
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 2 - [1권] Part 2. 시험과 학습 - AI로 공부 효율 높이기
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 2 - [1권] Part 2. 시험과 학습 - AI로 공부 효율 높이기
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    시험 전날, 두꺼운 교재를 빠르게 정리해야 할 때
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    어려운 개념이 이해가 안 될 때 - AI 과외 선생님 만들기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    탐구보고서 주제 잡기와 자료 분석
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 3 - [1권] Part 3. 과제와 프로젝트 - 결과물의 질을 높이다
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 3 - [1권] Part 3. 과제와 프로젝트 - 결과물의 질을 높이다
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    독서 감상문과 독후활동 - 책 한 권을 200% 활용하기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    발표 자료 준비 - 조사부터 슬라이드까지 한 번에
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    팀 프로젝트에서 자료를 함께 정리할 때
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 4 - [2권] Part 4. 진로와 심화 탐색 - 나의 미래를 설계하다
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 4 - [2권] Part 4. 진로와 심화 탐색 - 나의 미래를 설계하다
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    생활기록부 활동 정리 - 흩어진 경험을 하나의 스토리로
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    관심 직업과 진로 분야 깊이 탐색하기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter13/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    논문이나 전문 기사 읽기 - 어려운 자료도 두렵지 않게
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 5 - [2권] Part 5. 사고력과 표현력 - AI와 함께 생각을 키우다
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 5 - [2권] Part 5. 사고력과 표현력 - AI와 함께 생각을 키우다
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter14/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    시사 이슈 분석과 나의 의견 정리하기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter15/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    글쓰기 주제 잡기와 내용 구성 - 백지 공포 탈출
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    예술·문화 작품 분석과 감상문 쓰기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter17/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    토론 준비 - 다양한 관점을 무기로 만들기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter18/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    여러 자료를 비교 분석해서 결론 내리기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 6 - [2권] Part 6. 언어와 확장 - 세계로 시야를 넓히다
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 6 - [2권] Part 6. 언어와 확장 - 세계로 시야를 넓히다
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter19/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    영어 원문 자료 읽기 - 언어 장벽 넘기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter20/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    나만의 NotebookLM 활용 전략 세우기 - 마스터로의 도약
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 이 장에서 배우는 것
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💡 왜 이걸 배우나요?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-source" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 1: 소스(Source)란 무엇인가?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 2: 업로드 가능한 소스 형식 총정리
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-vs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 3: 좋은 소스 vs 나쁜 소스
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 4: 주제별 노트북 구성 전략
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔨 따라하기: 나만의 학습 노트북에 소스 올려보기
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔨 따라하기: 나만의 학습 노트북에 소스 올려보기">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: 새 노트북 만들기 🆕
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-pdf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: PDF 소스 올리기 📄
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-url" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: 웹 URL 소스 올리기 🌐
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 4: 텍스트 직접 붙여넣기 📝
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 5: AI에게 질문해서 소스 활용 확인하기 🤖
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 6: 소스 품질 비교 실험 🔬
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📝 전체 실습 흐름 정리
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚠️ 자주 하는 실수
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="⚠️ 자주 하는 실수">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-pdf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실수 1: 스캔 PDF를 그대로 올리기 📸
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실수 2: 관련 없는 소스를 한 노트북에 섞기 🎲
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실수 3: 소스 개수 제한을 모르고 무한정 올리려 하기 📚
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실수 4: 소스를 올리고 확인하지 않기 👻
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ✅ 스스로 점검하기
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 더 해보기
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔗 다음 장으로
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="chapter-02-">📖 Chapter 02. 소스 올리기의 기술 - 좋은 재료가 좋은 결과를 만든다<a class="headerlink" href="#chapter-02-" title="Permanent link">&para;</a></h1>
+<hr />
+<h2 id="_1">🎯 이 장에서 배우는 것<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> PDF, 웹 URL, 텍스트, Google Docs 등 다양한 형식의 소스를 노트북에 업로드할 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 소스의 품질이 AI 응답의 정확도에 미치는 영향을 이해하고 양질의 소스를 선별할 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 여러 소스를 하나의 노트북에 조합하여 주제별 학습 공간을 구성할 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 소스 개수·용량 제한 등 실전 주의사항을 파악하고 대처할 수 있다</li>
+</ul>
+<hr />
+<h2 id="_2">💡 왜 이걸 배우나요?<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>이런 경험, 한 번쯤 있지 않나요?</p>
+<blockquote>
+<p>🗣️ "발표 준비하려고 PDF도 다운받고, 블로그도 저장하고, 교과서도 펼쳤는데… 어디에 뭐가 있었는지 기억이 안 나!"</p>
+</blockquote>
+<p>자료를 열심히 모아 놓고도 정작 쓸 때 찾지 못하면, 수집한 시간이 모두 낭비가 됩니다.</p>
+<p>NotebookLM은 바로 이 문제를 해결해 줍니다. <strong>여러분이 올린 소스를 AI가 전부 읽고 기억해서</strong>, 질문하면 그 안에서 답을 찾아주거든요. 마치 모든 자료를 외우고 있는 과외 선생님을 옆에 두는 것과 같습니다.</p>
+<p>하지만 중요한 포인트가 있어요. <strong>요리사가 신선한 재료로 요리해야 맛있는 음식이 나오듯, AI도 좋은 소스를 받아야 정확한 답변을 내놓습니다.</strong> 이번 장에서는 소스를 올리는 방법뿐 아니라, "어떤 소스가 좋은 소스인지"까지 함께 배워보겠습니다.</p>
+<hr />
+<h2 id="_3">📚 핵심 개념<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<h3 id="1-source">개념 1: 소스(Source)란 무엇인가?<a class="headerlink" href="#1-source" title="Permanent link">&para;</a></h3>
+<p><strong>🧊 비유로 시작</strong></p>
+<p>냉장고를 떠올려 보세요. 냉장고에 재료를 넣어야 요리를 할 수 있잖아요? NotebookLM에서 <strong>소스</strong>는 바로 그 "냉장고 속 재료"입니다. 여러분이 올린 소스만을 바탕으로 AI가 답변을 만들어 냅니다. 냉장고에 당근밖에 없으면 당근 요리만 가능하듯, 소스에 없는 내용은 AI도 답할 수 없어요.</p>
+<p><strong>📌 정확한 정의</strong></p>
+<p>소스란, NotebookLM 노트북에 업로드하는 <strong>모든 참고 자료</strong>를 말합니다. AI는 이 소스들의 내용 범위 안에서만 응답을 생성하므로, 일반적인 ChatGPT와 달리 "환각(hallucination)"이 크게 줄어듭니다.</p>
+<p><strong>✏️ 예시로 확인</strong></p>
+<ul>
+<li>한국사 발표를 준비한다면 → 교과서 PDF + 수업 필기 텍스트 + 참고 논문 URL</li>
+<li>영어 독후감을 쓴다면 → 원서 PDF + 단어 정리 Google Docs</li>
+<li>코딩 프로젝트를 정리한다면 → 기술 문서 URL + 회의록 텍스트</li>
+</ul>
+<hr />
+<h3 id="2">개념 2: 업로드 가능한 소스 형식 총정리<a class="headerlink" href="#2" title="Permanent link">&para;</a></h3>
+<p><strong>🧊 비유로 시작</strong></p>
+<p>냉장고에 넣을 수 있는 재료에도 종류가 있죠. 채소, 과일, 고기, 음료… NotebookLM의 냉장고도 다양한 형식의 재료를 받아들입니다.</p>
+<p><strong>📌 지원 형식 한눈에 보기</strong></p>
+<ul>
+<li><strong>📄 PDF</strong> — 교과서, 논문, 보고서 등 가장 많이 쓰이는 형식</li>
+<li><strong>🌐 웹사이트 URL</strong> — 붙여넣기만 하면 해당 페이지 내용을 자동으로 가져옴</li>
+<li><strong>📝 복사한 텍스트</strong> — 직접 텍스트를 붙여넣어 소스로 등록</li>
+<li><strong>📑 Google Docs / Google Slides</strong> — Google 계정 연동으로 바로 불러오기</li>
+<li><strong>🎬 YouTube URL</strong> — 영상의 자막(스크립트)을 소스로 활용</li>
+</ul>
+<p><strong>✏️ 실전 팁</strong></p>
+<blockquote>
+<p>💡 한 노트북에 <strong>최대 50개</strong>의 소스를 올릴 수 있고, 소스 1개당 약 <strong>50만 단어(약 500페이지)</strong>까지 지원됩니다. 파일 크기는 <strong>200MB 이하</strong>를 권장합니다.</p>
+</blockquote>
+<hr />
+<h3 id="3-vs">개념 3: 좋은 소스 vs 나쁜 소스<a class="headerlink" href="#3-vs" title="Permanent link">&para;</a></h3>
+<p><strong>🧊 비유로 시작</strong></p>
+<p>같은 김치찌개라도 잘 익은 김치로 끓이면 깊은 맛이 나고, 상한 김치로 끓이면 맛이 이상해지죠. AI 응답도 마찬가지입니다. <strong>소스의 품질 = AI 답변의 품질</strong>이에요.</p>
+<p><strong>📌 좋은 소스의 조건</strong></p>
+<ul>
+<li><strong>내용이 명확하다</strong> — 주제에 관한 구체적인 정보가 담겨 있음</li>
+<li><strong>구조가 잘 잡혀 있다</strong> — 제목, 소제목, 단락 구분이 되어 있음</li>
+<li><strong>텍스트가 깨끗하다</strong> — OCR 오류나 깨진 문자 없이 읽기 좋은 상태</li>
+<li><strong>출처가 신뢰할 수 있다</strong> — 교과서, 공식 문서, 학술 자료 등</li>
+</ul>
+<p><strong>📌 나쁜 소스의 특징</strong></p>
+<ul>
+<li><strong>스캔 품질이 낮은 PDF</strong> — 글자가 뭉개져서 AI가 제대로 읽지 못함</li>
+<li><strong>광고·댓글이 잔뜩 섞인 웹페이지</strong> — 핵심 정보 대비 노이즈가 많음</li>
+<li><strong>주제와 관련 없는 자료</strong> — AI가 엉뚱한 내용을 끌어와 답변함</li>
+<li><strong>너무 짧은 메모</strong> — 맥락 없이 단어만 나열되어 있으면 AI가 해석 불가</li>
+</ul>
+<div class="mermaid">graph LR
+    A["좋은 소스 🟢"] --&gt; B["정확하고 구체적인 AI 답변"]
+    C["나쁜 소스 🔴"] --&gt; D["부정확하거나 엉뚱한 AI 답변"]
+
+    style A fill:#d4edda,stroke:#28a745
+    style B fill:#d4edda,stroke:#28a745
+    style C fill:#f8d7da,stroke:#dc3545
+    style D fill:#f8d7da,stroke:#dc3545</div>
+<hr />
+<h3 id="4">개념 4: 주제별 노트북 구성 전략<a class="headerlink" href="#4" title="Permanent link">&para;</a></h3>
+<p><strong>🧊 비유로 시작</strong></p>
+<p>학교 과목마다 다른 바인더를 쓰는 것처럼, NotebookLM에서도 <strong>주제별로 노트북을 분리</strong>하는 것이 좋습니다. 수학 바인더에 국어 프린트를 끼워 넣으면 나중에 찾기 어렵잖아요?</p>
+<p><strong>📌 구성 원칙</strong></p>
+<ul>
+<li><strong>하나의 노트북 = 하나의 주제(또는 프로젝트)</strong> 로 관리</li>
+<li>관련 소스끼리 같은 노트북에 모아두면 AI가 <strong>맥락을 정확히 파악</strong>함</li>
+<li>서로 다른 주제의 소스가 섞이면 AI가 혼동할 수 있음</li>
+</ul>
+<p><strong>✏️ 예시: 기말고사 준비</strong></p>
+<ul>
+<li>📓 <strong>"한국사 기말"</strong> 노트북 → 한국사 교과서 PDF + 수업 필기 + 기출문제</li>
+<li>📓 <strong>"영어 에세이"</strong> 노트북 → 원서 PDF + 에세이 작성 가이드 URL</li>
+<li>📓 <strong>"과학 탐구"</strong> 노트북 → 실험 보고서 + 참고 논문 PDF</li>
+</ul>
+<hr />
+<h2 id="_4">🔨 따라하기: 나만의 학습 노트북에 소스 올려보기<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
+<p>이제 직접 해볼 시간입니다! 🎉 여기서는 하나의 노트북을 만들고, <strong>세 가지 형식의 소스</strong>를 차례로 올려본 뒤, 소스 품질에 따라 AI 응답이 어떻게 달라지는지 실험합니다.</p>
+<blockquote>
+<p>🛠️ <strong>준비물</strong>: Google 계정으로 로그인한 상태, 웹 브라우저(Chrome 권장)</p>
+</blockquote>
+<hr />
+<h3 id="step-1">Step 1: 새 노트북 만들기 🆕<a class="headerlink" href="#step-1" title="Permanent link">&para;</a></h3>
+<ol>
+<li><a href="https://notebooklm.google.com">NotebookLM</a>에 접속합니다.</li>
+<li>화면에 보이는 <strong>"새 노트북"</strong> 또는 <strong>"+ 만들기"</strong> 버튼을 클릭합니다.</li>
+<li>노트북 이름을 지정합니다. 예: <code>"Chapter02 실습 - 소스 올리기"</code></li>
+</ol>
+<blockquote>
+<p>💡 1장에서 이미 만든 노트북이 있다면, 새로 만들어서 실습하는 것을 추천합니다. 주제가 다르니까요!</p>
+</blockquote>
+<hr />
+<h3 id="step-2-pdf">Step 2: PDF 소스 올리기 📄<a class="headerlink" href="#step-2-pdf" title="Permanent link">&para;</a></h3>
+<p>가장 흔하게 사용하는 PDF 업로드부터 시작합니다.</p>
+<ol>
+<li>노트북 화면 왼쪽의 <strong>"소스"</strong> 패널에서 <strong>"+" 버튼</strong> (또는 "소스 추가")을 클릭합니다.</li>
+<li><strong>"PDF 업로드"</strong> 를 선택합니다.</li>
+<li>컴퓨터에서 PDF 파일을 선택합니다.</li>
+<li>실습용으로 아무 PDF나 괜찮습니다. (예: 수업 자료, 위키백과 문서를 PDF로 저장한 것 등)</li>
+<li>없다면 아무 위키백과 문서를 열고 <code>Ctrl + P → PDF로 저장</code>하면 됩니다.</li>
+<li>업로드가 완료되면 왼쪽 소스 목록에 파일명이 나타납니다.</li>
+<li>소스를 클릭하면 <strong>AI가 자동으로 요약한 내용</strong>이 표시됩니다. 한번 읽어보세요!</li>
+</ol>
+<blockquote>
+<p>⚠️ <strong>주의</strong>: 이미지만으로 이루어진 스캔 PDF는 텍스트 인식이 안 될 수 있습니다. 글자를 드래그해서 선택할 수 있는 PDF인지 먼저 확인하세요!</p>
+</blockquote>
+<hr />
+<h3 id="step-3-url">Step 3: 웹 URL 소스 올리기 🌐<a class="headerlink" href="#step-3-url" title="Permanent link">&para;</a></h3>
+<p>이번에는 웹페이지를 소스로 추가합니다.</p>
+<ol>
+<li>다시 <strong>"+" 버튼</strong> → <strong>"웹사이트"</strong> 를 선택합니다.</li>
+<li>참고하고 싶은 웹페이지 URL을 복사해서 붙여넣습니다.</li>
+<li>실습 예시: <code>https://ko.wikipedia.org/wiki/인공지능</code> (또는 관심 있는 아무 주제)</li>
+<li><strong>"삽입"</strong> 을 클릭합니다.</li>
+<li>잠시 후 소스 목록에 해당 웹페이지가 추가됩니다.</li>
+</ol>
+<blockquote>
+<p>💡 <strong>팁</strong>: 로그인이 필요한 페이지, 동적으로 로딩되는 페이지(일부 뉴스 사이트 등)는 내용을 제대로 가져오지 못할 수 있어요. 이럴 땐 해당 페이지의 텍스트를 복사해서 "텍스트 붙여넣기"로 올리는 것이 더 확실합니다.</p>
+</blockquote>
+<hr />
+<h3 id="step-4">Step 4: 텍스트 직접 붙여넣기 📝<a class="headerlink" href="#step-4" title="Permanent link">&para;</a></h3>
+<p>수업 시간에 필기한 내용이나, 어딘가에서 복사한 텍스트를 직접 소스로 등록할 수 있습니다.</p>
+<ol>
+<li><strong>"+" 버튼</strong> → <strong>"복사한 텍스트"</strong> 를 선택합니다.</li>
+<li>텍스트 입력 창이 나타나면, 아래 예시를 복사해서 붙여넣어 보세요.</li>
+</ol>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>[인공지능 수업 필기 - 3주차]
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>1. 머신러닝의 정의
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>   - 컴퓨터가 데이터를 통해 스스로 학습하는 기술
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>   - 명시적 프로그래밍 없이 패턴을 발견함
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>2. 머신러닝의 종류
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>   - 지도학습: 정답이 있는 데이터로 학습 (예: 스팸 메일 분류)
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>   - 비지도학습: 정답 없이 데이터의 구조를 파악 (예: 고객 군집 분석)
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>   - 강화학습: 보상을 통해 최적의 행동을 학습 (예: 게임 AI)
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>3. 핵심 포인트
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>   - 데이터의 양과 질이 모델 성능을 좌우한다
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>   - 과적합(overfitting) 주의: 훈련 데이터에만 잘 맞고 새 데이터에 약한 현상
+</span></code></pre></div>
+<ol>
+<li>제목을 입력합니다. 예: <code>"AI 수업 3주차 필기"</code></li>
+<li><strong>"삽입"</strong> 을 클릭합니다.</li>
+</ol>
+<blockquote>
+<p>🎉 이제 여러분의 노트북에 <strong>PDF + 웹 URL + 텍스트</strong>, 세 가지 형식의 소스가 모두 올라갔습니다!</p>
+</blockquote>
+<hr />
+<h3 id="step-5-ai">Step 5: AI에게 질문해서 소스 활용 확인하기 🤖<a class="headerlink" href="#step-5-ai" title="Permanent link">&para;</a></h3>
+<p>소스를 올렸으니, AI가 제대로 이해했는지 확인해 봅시다.</p>
+<ol>
+<li>화면 하단의 <strong>채팅 입력창</strong>에 다음과 같이 질문합니다.</li>
+</ol>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>내가 올린 소스들의 핵심 내용을 각각 한 줄로 요약해 줘.
+</span></code></pre></div>
+<ol>
+<li>
+<p>AI의 응답을 확인합니다. 각 소스에서 핵심 내용을 뽑아서 요약해 주는 것을 볼 수 있어요.</p>
+</li>
+<li>
+<p>이번에는 좀 더 구체적으로 질문해 봅니다.</p>
+</li>
+</ol>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>머신러닝의 종류 세 가지를 설명해 주고, 각각의 실생활 예시를 알려줘.
+</span></code></pre></div>
+<ol>
+<li>AI가 여러분이 올린 필기 내용을 바탕으로 답변하는 것을 확인하세요. 응답 옆에 <strong>출처 표시(인용 번호)</strong>가 나타나는 것도 확인해 보세요!</li>
+</ol>
+<blockquote>
+<p>💡 <strong>핵심 포인트</strong>: AI의 답변 옆에 있는 숫자를 클릭하면, 어떤 소스의 어느 부분에서 해당 정보를 가져왔는지 바로 확인할 수 있습니다. 이것이 NotebookLM의 가장 강력한 기능 중 하나예요!</p>
+</blockquote>
+<hr />
+<h3 id="step-6">Step 6: 소스 품질 비교 실험 🔬<a class="headerlink" href="#step-6" title="Permanent link">&para;</a></h3>
+<p>이번이 가장 재미있는 단계입니다! 좋은 소스와 나쁜 소스의 차이를 직접 체감해 봅시다.</p>
+<p><strong>실험 A: 좋은 소스로 질문하기</strong></p>
+<p>위에서 올린 잘 정리된 필기를 기반으로 질문합니다.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>과적합이 뭔지 쉽게 설명해 줘.
+</span></code></pre></div>
+<p>→ AI가 소스의 내용을 바탕으로 <strong>정확하고 구체적인 답변</strong>을 해 줄 거예요.</p>
+<p><strong>실험 B: 나쁜 소스 추가 후 비교</strong></p>
+<p>이번에는 일부러 품질이 낮은 소스를 추가해 봅시다.</p>
+<ol>
+<li><strong>"+" 버튼</strong> → <strong>"복사한 텍스트"</strong> 로 아래 내용을 올립니다.</li>
+</ol>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>AI 관련 메모
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>- AI 좋다
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>- 미래 기술
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>- 뭔가 대단함
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>- 로봇? 
+</span></code></pre></div>
+<ol>
+<li>제목: <code>"대충 적은 메모"</code></li>
+<li>이제 같은 질문을 해 봅니다.</li>
+</ol>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>인공지능의 미래에 대해 자세히 설명해 줘.
+</span></code></pre></div>
+<p>→ AI가 구체적인 내용을 찾지 못해 <strong>피상적이거나 제한적인 답변</strong>을 하는 것을 확인할 수 있습니다.</p>
+<blockquote>
+<p>🔑 <strong>실험 결론</strong>: 같은 AI라도 소스의 품질에 따라 답변의 깊이가 완전히 달라집니다. "좋은 재료 → 좋은 요리"는 AI의 세계에서도 진리입니다!</p>
+</blockquote>
+<hr />
+<h2 id="_5">📝 전체 실습 흐름 정리<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
+<div class="mermaid">graph TD
+    A["🆕 새 노트북 생성"] --&gt; B["📄 PDF 업로드"]
+    B --&gt; C["🌐 웹 URL 추가"]
+    C --&gt; D["📝 텍스트 붙여넣기"]
+    D --&gt; E["🤖 AI에게 질문하기"]
+    E --&gt; F["🔬 소스 품질 비교 실험"]
+    F --&gt; G["✨ 좋은 소스의 중요성 체감!"]
+
+    style A fill:#e3f2fd,stroke:#1976d2
+    style G fill:#fff9c4,stroke:#f9a825</div>
+<hr />
+<h2 id="_6">⚠️ 자주 하는 실수<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h2>
+<h3 id="1-pdf">실수 1: 스캔 PDF를 그대로 올리기 📸<a class="headerlink" href="#1-pdf" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p>"교과서를 스마트폰으로 찍어서 PDF로 만들었는데, AI가 아무것도 못 읽어요!"</p>
+</blockquote>
+<p>스캔한 이미지 PDF는 텍스트 데이터가 없는 경우가 많습니다. <strong>해결 방법</strong>: OCR(광학 문자 인식)을 먼저 적용하거나, 텍스트를 직접 타이핑해서 올리세요. Google Drive에 이미지를 올린 뒤 Google Docs로 열면 자동 OCR이 적용되는 팁도 있어요!</p>
+<h3 id="2_1">실수 2: 관련 없는 소스를 한 노트북에 섞기 🎲<a class="headerlink" href="#2_1" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p>"귀찮으니까 수학, 영어, 과학 자료를 다 하나에 넣었더니 AI가 이상한 답을 해요."</p>
+</blockquote>
+<p>서로 다른 주제의 소스가 섞이면, AI가 맥락을 혼동하여 엉뚱한 내용을 참고할 수 있습니다. <strong>해결 방법</strong>: 반드시 주제별로 노트북을 분리하세요. 노트북 만드는 데 10초면 됩니다!</p>
+<h3 id="3">실수 3: 소스 개수 제한을 모르고 무한정 올리려 하기 📚<a class="headerlink" href="#3" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p>"자료 100개를 다 올리고 싶은데 안 돼요!"</p>
+</blockquote>
+<p>한 노트북당 소스는 <strong>최대 50개</strong>입니다. <strong>해결 방법</strong>: 정말 핵심적인 자료만 선별하세요. 비슷한 내용의 자료가 여러 개라면, 가장 잘 정리된 것 하나만 올리는 것이 오히려 효과적입니다. 양보다 질!</p>
+<h3 id="4_1">실수 4: 소스를 올리고 확인하지 않기 👻<a class="headerlink" href="#4_1" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p>"분명 올렸는데 AI가 해당 내용을 모른다고 해요."</p>
+</blockquote>
+<p>업로드 후 소스를 클릭해서 AI가 생성한 요약을 반드시 확인하세요. 가끔 웹 URL의 내용이 제대로 로딩되지 않거나, PDF가 깨져서 빈 내용으로 인식되는 경우가 있습니다. <strong>확인 습관</strong>이 중요합니다!</p>
+<hr />
+<h2 id="_7">✅ 스스로 점검하기<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h2>
+<p>아래 항목을 하나씩 체크하며 이번 장의 학습을 점검해 보세요.</p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> PDF 파일을 노트북에 업로드할 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 웹사이트 URL을 소스로 추가할 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 텍스트를 직접 붙여넣어 소스로 등록할 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 소스를 올린 후 AI에게 질문하여 답변을 받을 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 좋은 소스와 나쁜 소스의 차이를 설명할 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 소스 개수 제한(50개)과 용량 제한(200MB)을 알고 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 주제별로 노트북을 분리해야 하는 이유를 이해한다</li>
+</ul>
+<blockquote>
+<p>🏆 <strong>7개 모두 체크했다면</strong>, 이번 장을 완벽하게 마스터한 것입니다!</p>
+</blockquote>
+<hr />
+<h2 id="_8">🚀 더 해보기<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h2>
+<p>이번 장의 내용이 잘 이해됐다면, 아래 도전 과제를 시도해 보세요!</p>
+<p><strong>도전 1: 나만의 학습 노트북 만들기</strong> 📓</p>
+<p>지금 공부하고 있는 과목 하나를 골라서 노트북을 만들어 보세요.
+- 교과서 PDF (또는 일부 챕터)
+- 수업 필기를 텍스트로 정리해서 올리기
+- 관련 참고 자료 URL 2~3개 추가
+- 만든 뒤 "이번 단원의 핵심 내용을 정리해 줘"라고 질문해 보기</p>
+<p><strong>도전 2: YouTube 소스 활용하기</strong> 🎬</p>
+<p>관심 있는 교육 유튜브 영상의 URL을 소스로 추가하고, "이 영상에서 가장 중요한 포인트 3가지가 뭐야?"라고 질문해 보세요. 자막이 있는 영상이라면 놀라울 만큼 정확한 답변을 받을 수 있습니다.</p>
+<p><strong>도전 3: Google Docs 연동 체험하기</strong> 📑</p>
+<p>Google Docs에 간단한 문서를 하나 만들고, 소스 추가에서 <strong>Google Docs</strong> 옵션을 선택해서 불러와 보세요. 문서를 수정하면 소스도 업데이트할 수 있는지 확인해 보는 것도 좋은 실험입니다.</p>
+<hr />
+<h2 id="_9">🔗 다음 장으로<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h2>
+<p>이번 장에서 우리는 NotebookLM의 <strong>핵심 재료인 소스</strong>를 올리는 방법을 배웠습니다. PDF, 웹 URL, 텍스트 등 다양한 형식의 자료를 업로드하고, 소스의 품질이 AI 답변에 얼마나 큰 영향을 미치는지 직접 실험으로 확인했어요.</p>
+<p>소스라는 냉장고 재료가 준비되었으니, 이제 본격적으로 <strong>요리를 시작할 차례</strong>입니다! 🍳</p>
+<blockquote>
+<p><strong>다음 장 예고</strong>: 📖 <strong>Chapter 03 — AI와 대화하기의 기술</strong>에서는 업로드한 소스를 바탕으로 AI에게 효과적으로 질문하는 방법을 배웁니다. 같은 소스라도 "어떻게 질문하느냐"에 따라 답변의 질이 완전히 달라지거든요. 기대하세요! 🚀</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>🌟 <strong>이번 장의 한 줄 요약</strong>: NotebookLM에 좋은 소스를 올리는 것은, AI에게 좋은 재료를 주는 것과 같다. 좋은 재료가 좋은 결과를 만든다!</p>
+</blockquote>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  맨위로
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.indexes", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\ud074\ub9bd\ubcf4\ub4dc\uc5d0 \ubcf5\uc0ac\ub428", "clipboard.copy": "\ud074\ub9bd\ubcf4\ub4dc\ub85c \ubcf5\uc0ac", "search.result.more.one": "\uc774 \ubb38\uc11c\uc5d0\uc11c 1\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.more.other": "\uc774 \ubb38\uc11c\uc5d0\uc11c #\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.none": "\uac80\uc0c9\uc5b4\uc640 \uc77c\uce58\ud558\ub294 \ubb38\uc11c\uac00 \uc5c6\uc2b5\ub2c8\ub2e4", "search.result.one": "1\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.other": "#\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.placeholder": "\uac80\uc0c9\uc5b4\ub97c \uc785\ub825\ud558\uc138\uc694", "search.result.term.missing": "\ud3ec\ud568\ub418\uc9c0 \uc54a\uc740 \uac80\uc0c9\uc5b4", "select.version": "\ubc84\uc804 \uc120\ud0dd"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+        <script src="../javascripts/title-link.js"></script>
+      
+    
+  </body>
+</html>

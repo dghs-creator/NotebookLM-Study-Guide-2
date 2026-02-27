@@ -1,0 +1,2325 @@
+
+<!doctype html>
+<html lang="ko" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="실제 학교생활 상황에서 출발하여 NotebookLM을 자연스럽게 활용하는 힘을 기르는 체계적 가이드로, 초보자부터 숙련자까지 단계별로 성장할 수 있는 실습 중심 교육자료입니다.">
+      
+      
+        <meta name="author" content="Created with EduFlow">
+      
+      
+      
+        <link rel="prev" href="../chapter09/">
+      
+      
+        <link rel="next" href="../chapter11/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.3">
+    
+    
+      
+        <title>팀 프로젝트에서 자료를 함께 정리할 때 - NotebookLM 완전 정복 - 고등학생을 위한 맞춤형 AI 학습 가이드</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+KR:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans KR";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/custom.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          콘텐츠로 이동
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="상단/헤더">
+    <a href=".." title="NotebookLM 완전 정복 - 고등학생을 위한 맞춤형 AI 학습 가이드" class="md-header__button md-logo" aria-label="NotebookLM 완전 정복 - 고등학생을 위한 맞춤형 AI 학습 가이드" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            NotebookLM 완전 정복 - 고등학생을 위한 맞춤형 AI 학습 가이드
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              팀 프로젝트에서 자료를 함께 정리할 때
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-purple"  aria-label="다크 모드로 전환"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="다크 모드로 전환" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="deep-purple"  aria-label="라이트 모드로 전환"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="라이트 모드로 전환" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="검색" placeholder="검색" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="검색">
+        
+        <button type="reset" class="md-search__icon md-icon" title="지우기" aria-label="지우기" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            검색 초기화
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="탭" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 1 - [1권] Part 1. NotebookLM 시작하기 - 첫걸음 떼기
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter05/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 2 - [1권] Part 2. 시험과 학습 - AI로 공부 효율 높이기
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../chapter08/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 3 - [1권] Part 3. 과제와 프로젝트 - 결과물의 질을 높이다
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter11/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 4 - [2권] Part 4. 진로와 심화 탐색 - 나의 미래를 설계하다
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter14/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 5 - [2권] Part 5. 사고력과 표현력 - AI와 함께 생각을 키우다
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter19/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 6 - [2권] Part 6. 언어와 확장 - 세계로 시야를 넓히다
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="NotebookLM 완전 정복 - 고등학생을 위한 맞춤형 AI 학습 가이드" class="md-nav__button md-logo" aria-label="NotebookLM 완전 정복 - 고등학생을 위한 맞춤형 AI 학습 가이드" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    NotebookLM 완전 정복 - 고등학생을 위한 맞춤형 AI 학습 가이드
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 1 - [1권] Part 1. NotebookLM 시작하기 - 첫걸음 떼기
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 1 - [1권] Part 1. NotebookLM 시작하기 - 첫걸음 떼기
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NotebookLM이 뭐야? - AI 학습 도우미와의 첫 만남
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    소스 올리기의 기술 - 좋은 재료가 좋은 결과를 만든다
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI에게 질문하는 법 - 프롬프트 작성 기초
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    스튜디오 기능 한눈에 보기 - 9가지 출력의 세계
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 2 - [1권] Part 2. 시험과 학습 - AI로 공부 효율 높이기
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 2 - [1권] Part 2. 시험과 학습 - AI로 공부 효율 높이기
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    시험 전날, 두꺼운 교재를 빠르게 정리해야 할 때
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    어려운 개념이 이해가 안 될 때 - AI 과외 선생님 만들기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    탐구보고서 주제 잡기와 자료 분석
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 3 - [1권] Part 3. 과제와 프로젝트 - 결과물의 질을 높이다
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 3 - [1권] Part 3. 과제와 프로젝트 - 결과물의 질을 높이다
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    독서 감상문과 독후활동 - 책 한 권을 200% 활용하기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    발표 자료 준비 - 조사부터 슬라이드까지 한 번에
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    팀 프로젝트에서 자료를 함께 정리할 때
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    팀 프로젝트에서 자료를 함께 정리할 때
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 이 장에서 배우는 것
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💡 왜 이걸 배우나요?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-shared-knowledge-base" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 1: 공유 지식 베이스 (Shared Knowledge Base)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 2: 중복 제거와 빈 영역 파악
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 3: 데이터표를 활용한 자료 매핑
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 4: 보고서 기능으로 결과물 통합
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔨 따라하기
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔨 따라하기">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        시나리오 설정
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: 팀 프로젝트 전용 노트북 만들기 🏗️
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: 자료 간 중복과 차이점 분석하기 🔍
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: 데이터표로 자료 매핑하기 📊
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 4: 보고서 초안 생성하기 📝
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 5: 역할 분담과 협업 전략 세우기 🤝
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 6: 최종 점검과 품질 높이기 ✨
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📝 전체 프롬프트 모음
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚠️ 자주 하는 실수
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ✅ 스스로 점검하기
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 더 해보기
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔗 다음 장으로
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 4 - [2권] Part 4. 진로와 심화 탐색 - 나의 미래를 설계하다
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 4 - [2권] Part 4. 진로와 심화 탐색 - 나의 미래를 설계하다
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    생활기록부 활동 정리 - 흩어진 경험을 하나의 스토리로
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    관심 직업과 진로 분야 깊이 탐색하기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter13/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    논문이나 전문 기사 읽기 - 어려운 자료도 두렵지 않게
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 5 - [2권] Part 5. 사고력과 표현력 - AI와 함께 생각을 키우다
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 5 - [2권] Part 5. 사고력과 표현력 - AI와 함께 생각을 키우다
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter14/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    시사 이슈 분석과 나의 의견 정리하기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter15/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    글쓰기 주제 잡기와 내용 구성 - 백지 공포 탈출
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    예술·문화 작품 분석과 감상문 쓰기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter17/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    토론 준비 - 다양한 관점을 무기로 만들기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter18/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    여러 자료를 비교 분석해서 결론 내리기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 6 - [2권] Part 6. 언어와 확장 - 세계로 시야를 넓히다
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 6 - [2권] Part 6. 언어와 확장 - 세계로 시야를 넓히다
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter19/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    영어 원문 자료 읽기 - 언어 장벽 넘기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter20/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    나만의 NotebookLM 활용 전략 세우기 - 마스터로의 도약
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 이 장에서 배우는 것
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💡 왜 이걸 배우나요?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-shared-knowledge-base" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 1: 공유 지식 베이스 (Shared Knowledge Base)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 2: 중복 제거와 빈 영역 파악
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 3: 데이터표를 활용한 자료 매핑
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 4: 보고서 기능으로 결과물 통합
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔨 따라하기
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔨 따라하기">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        시나리오 설정
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: 팀 프로젝트 전용 노트북 만들기 🏗️
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: 자료 간 중복과 차이점 분석하기 🔍
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: 데이터표로 자료 매핑하기 📊
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 4: 보고서 초안 생성하기 📝
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 5: 역할 분담과 협업 전략 세우기 🤝
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 6: 최종 점검과 품질 높이기 ✨
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📝 전체 프롬프트 모음
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚠️ 자주 하는 실수
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ✅ 스스로 점검하기
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 더 해보기
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔗 다음 장으로
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="_1">팀 프로젝트에서 자료를 함께 정리할 때<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<p><strong>[1권] Part 3. 과제와 프로젝트 - 결과물의 질을 높이다 | 10차시</strong></p>
+<hr />
+<h2 id="_2">🎯 이 장에서 배우는 것<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 팀원들이 각자 조사한 자료를 하나의 노트북에 통합하여 공유 지식 베이스를 구축할 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 통합된 자료에서 중복 제거, 관점 비교, 빈 영역 파악 등 자료 정리 작업을 수행할 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 데이터표 기능으로 자료별 출처·핵심 내용·담당자를 한눈에 정리할 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 보고서 기능으로 팀 프로젝트 최종 보고서 초안을 생성할 수 있다</li>
+</ul>
+<hr />
+<h2 id="_3">💡 왜 이걸 배우나요?<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<p>조별 과제를 해본 사람이라면 이 상황이 익숙할 겁니다.</p>
+<blockquote>
+<p>"4명이 각자 조사해왔는데, A랑 B가 조사한 내용이 반 이상 겹쳐요. 그런데 정작 중요한 부분은 아무도 안 다뤘어요. 발표가 모레인데 어떻게 정리하죠? 😰"</p>
+</blockquote>
+<p>자료를 모으는 것까지는 어렵지 않습니다. 진짜 어려운 건 <strong>흩어진 자료를 하나의 일관된 결과물로 만드는 것</strong>이죠. 이 과정에서 NotebookLM이 엄청난 도움을 줍니다.</p>
+<p>팀원 4명의 자료를 한 곳에 모아 놓으면, AI가 <strong>"이 부분은 겹치네요"</strong>, <strong>"이 관점은 빠져 있어요"</strong>, <strong>"이렇게 구조화하면 어떨까요"</strong>라고 알려줍니다. 마치 유능한 조교가 팀 옆에 앉아서 자료를 정리해주는 것과 같습니다.</p>
+<p>이번 장에서는 실제 팀 프로젝트 시나리오를 따라가며, 자료 통합부터 최종 보고서 초안 생성까지 전 과정을 실습합니다.</p>
+<hr />
+<h2 id="_4">📚 핵심 개념<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
+<h3 id="1-shared-knowledge-base">개념 1: 공유 지식 베이스 (Shared Knowledge Base)<a class="headerlink" href="#1-shared-knowledge-base" title="Permanent link">&para;</a></h3>
+<p><strong>🎭 비유로 시작하기</strong></p>
+<p>도서관을 떠올려 보세요. 팀원 4명이 각자 집에서 책을 읽고 메모를 했다면, 그 메모는 4개의 서랍에 흩어져 있는 겁니다. 이걸 하나의 도서관 서가에 모아두면? 누구든 와서 전체 자료를 한눈에 볼 수 있죠. NotebookLM의 노트북이 바로 이 <strong>팀 전용 도서관</strong> 역할을 합니다.</p>
+<p><strong>📖 정확한 정의</strong></p>
+<p>공유 지식 베이스란, 팀원들이 각자 수집한 자료(문서, 웹페이지, 메모 등)를 <strong>하나의 노트북에 모두 업로드</strong>하여 만든 통합 자료 저장소입니다. AI가 전체 자료를 동시에 읽고 분석할 수 있기 때문에, 개별 자료에서는 보이지 않던 연결점과 빈틈이 드러납니다.</p>
+<p><strong>✏️ 예시로 확인</strong></p>
+<p>"대학생 1인 가구 식비 절약 방법"이라는 주제로 팀 프로젝트를 한다고 합시다.
+- <strong>팀원 A</strong>: 자취생 식비 통계 자료 (PDF)
+- <strong>팀원 B</strong>: 식비 절약 블로그 글 3개 (웹 링크)
+- <strong>팀원 C</strong>: 편의점 vs 마트 가격 비교 조사 (Google Docs)
+- <strong>팀원 D</strong>: 밀키트 시장 동향 기사 (PDF)</p>
+<p>이 4개의 자료가 하나의 노트북에 모이면, AI는 전체를 관통하는 패턴을 파악할 수 있게 됩니다.</p>
+<hr />
+<h3 id="2">개념 2: 중복 제거와 빈 영역 파악<a class="headerlink" href="#2" title="Permanent link">&para;</a></h3>
+<p><strong>🎭 비유로 시작하기</strong></p>
+<p>퍼즐을 맞추고 있다고 상상해보세요. 팀원들이 각자 퍼즐 조각을 가져왔는데, 같은 모양의 조각이 2개씩 있기도 하고(중복), 한쪽 구석은 조각이 아예 없기도 합니다(빈 영역). NotebookLM은 이 퍼즐판을 위에서 내려다보며 <strong>"여기 조각이 겹쳐요!"</strong>, <strong>"저기는 비어있어요!"</strong>라고 알려주는 역할을 합니다.</p>
+<p><strong>📖 정확한 정의</strong></p>
+<ul>
+<li><strong>중복 제거</strong>: 여러 팀원의 자료에서 같은 내용이나 유사한 주장을 찾아 하나로 통합하는 작업</li>
+<li><strong>관점 비교</strong>: 같은 주제에 대해 서로 다른 입장이나 데이터를 나란히 놓고 분석하는 작업</li>
+<li><strong>빈 영역 파악</strong>: 팀의 전체 자료를 검토했을 때 아직 다루지 않은 주제나 관점을 식별하는 작업</li>
+</ul>
+<p><strong>✏️ 예시로 확인</strong></p>
+<p>위의 식비 절약 프로젝트에서 AI에게 분석을 요청하면 이런 결과가 나올 수 있습니다.
+- <strong>중복</strong>: A와 B의 자료 모두 "자취생 평균 식비 월 30만 원" 통계를 인용
+- <strong>관점 차이</strong>: C는 "마트가 저렴하다"는 입장, D는 "밀키트가 시간 대비 효율적"이라는 입장
+- <strong>빈 영역</strong>: "직접 요리 시 필요한 시간 비용"에 대한 분석이 빠져 있음</p>
+<hr />
+<h3 id="3">개념 3: 데이터표를 활용한 자료 매핑<a class="headerlink" href="#3" title="Permanent link">&para;</a></h3>
+<p><strong>🎭 비유로 시작하기</strong></p>
+<p>교실 칠판에 포스트잇을 붙여서 정리하는 것과 비슷합니다. 가로축에는 "출처 / 핵심 내용 / 담당자 / 신뢰도"를, 세로축에는 각 자료를 배치하면 전체 그림이 한눈에 들어오죠. NotebookLM의 데이터표(Structured Data) 기능이 이 역할을 합니다.</p>
+<p><strong>📖 정확한 정의</strong></p>
+<p>데이터표는 NotebookLM이 소스 자료에서 추출한 정보를 <strong>구조화된 형태</strong>로 정리한 것입니다. 프롬프트를 통해 원하는 항목(출처, 핵심 주장, 근거, 담당자 등)을 지정하면, AI가 각 소스에서 해당 정보를 자동으로 뽑아 정리해줍니다.</p>
+<p><strong>✏️ 예시로 확인</strong></p>
+<p>프롬프트: <em>"각 소스별로 출처명, 핵심 주장, 주요 데이터, 조사 담당자를 정리해줘"</em></p>
+<p>AI가 정리한 결과 예시:
+- <strong>소스 1 (자취생 식비 통계)</strong>
+  - 핵심 주장: 1인 가구 식비가 매년 증가 추세
+  - 주요 데이터: 월 평균 32만 원 (2024년 기준)
+  - 담당자: 팀원 A</p>
+<p>이런 식으로 모든 소스가 같은 형식으로 정리됩니다.</p>
+<hr />
+<h3 id="4">개념 4: 보고서 기능으로 결과물 통합<a class="headerlink" href="#4" title="Permanent link">&para;</a></h3>
+<p><strong>🎭 비유로 시작하기</strong></p>
+<p>요리에 비유하면, 지금까지는 재료를 손질하고 분류한 단계입니다. 이제 <strong>요리를 완성</strong>할 차례예요. 보고서 기능은 손질된 재료(정리된 자료)를 하나의 멋진 요리(보고서 초안)로 만들어주는 과정입니다.</p>
+<p><strong>📖 정확한 정의</strong></p>
+<p>NotebookLM의 보고서 기능은 노트북에 있는 모든 소스를 종합하여 <strong>지정한 형식과 구조에 맞는 문서를 자동 생성</strong>하는 기능입니다. 목차 구조, 분량, 강조할 관점 등을 프롬프트로 지시하면, 근거가 있는 초안을 만들어줍니다.</p>
+<p><strong>✏️ 예시로 확인</strong></p>
+<p>프롬프트: <em>"이 자료들을 바탕으로 '대학생 1인 가구 식비 절약 가이드' 보고서 초안을 만들어줘. 서론-현황 분석-절약 방법 비교-결론 구조로 작성해줘."</em></p>
+<p>AI는 팀원들의 자료에서 근거를 인용하며 일관된 흐름의 보고서를 생성합니다.</p>
+<hr />
+<h2 id="_5">🔨 따라하기<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
+<h3 id="_6">시나리오 설정<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p>여러분은 4명으로 구성된 팀에서 <strong>"대학생 1인 가구의 효율적인 식생활 전략"</strong>이라는 주제로 보고서를 작성합니다. 각 팀원이 서로 다른 측면의 자료를 조사해왔습니다.</p>
+</blockquote>
+<p>실습에서는 여러분이 <strong>팀장 역할</strong>로 자료를 통합하고 정리하는 전 과정을 진행합니다.</p>
+<hr />
+<h3 id="step-1">Step 1: 팀 프로젝트 전용 노트북 만들기 🏗️<a class="headerlink" href="#step-1" title="Permanent link">&para;</a></h3>
+<p><strong>1-1.</strong> NotebookLM(notebooklm.google.com)에 접속하여 새 노트북을 만듭니다.</p>
+<p><strong>1-2.</strong> 노트북 이름을 의미 있게 설정합니다.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>노트북 이름: [팀프로젝트] 대학생 1인가구 식생활 전략
+</span></code></pre></div>
+<blockquote>
+<p>💡 <strong>팁</strong>: 노트북 이름 앞에 <code>[팀프로젝트]</code>처럼 태그를 붙이면, 개인 학습용 노트북과 구분하기 쉽습니다.</p>
+</blockquote>
+<p><strong>1-3.</strong> 팀원 자료를 소스로 추가합니다. 실습을 위해 아래 방법 중 하나를 선택하세요.</p>
+<ul>
+<li><strong>방법 A (실제 팀이 있는 경우)</strong>: 팀원들에게 자료를 Google Docs나 PDF로 받아 업로드</li>
+<li><strong>방법 B (혼자 실습하는 경우)</strong>: 아래의 텍스트를 각각 별도의 "붙여넣은 텍스트" 소스로 추가</li>
+</ul>
+<p><strong>팀원 A 자료 (붙여넣은 텍스트로 추가)</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>[팀원A 조사자료 - 1인가구 식비 현황]
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>2024년 통계청 자료에 따르면 1인 가구의 월평균 식비는 약 32만 원이다.
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>대학생의 경우 생활비 중 식비 비중이 평균 35%로 가장 큰 지출 항목이다.
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>편의점 이용 빈도가 주 5회 이상인 대학생이 전체의 42%를 차지한다.
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>배달앱 지출이 월 평균 8만 원으로 전년 대비 15% 증가했다.
+</span></code></pre></div></p>
+<p><strong>팀원 B 자료 (붙여넣은 텍스트로 추가)</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>[팀원B 조사자료 - 식비 절약 실천법]
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>자취생 식비 절약 핵심은 장보기 계획이다.
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>주 1회 대형마트 장보기를 하면 월 식비를 20% 이상 줄일 수 있다.
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>식재료 소분 보관과 냉동 활용이 중요하다.
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>대학생 평균 식비 월 30만 원 중 외식과 배달이 60%를 차지한다.
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>밀프렙(meal prep)을 실천하면 시간과 비용을 동시에 절약할 수 있다.
+</span></code></pre></div></p>
+<p><strong>팀원 C 자료 (붙여넣은 텍스트로 추가)</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>[팀원C 조사자료 - 편의점 vs 마트 가격비교]
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>동일 제품 기준 편의점 가격은 대형마트 대비 평균 1.3배 비싸다.
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>그러나 1인분 소량 구매 시 마트에서 대용량을 사면 폐기율이 높아진다.
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>편의점 PB상품은 마트 일반 제품과 가격 차이가 크지 않다.
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>이동 시간과 교통비를 고려하면 근거리 편의점이 효율적인 경우도 있다.
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>대학생 평균 식비는 월 32만 원 수준이다.
+</span></code></pre></div></p>
+<p><strong>팀원 D 자료 (붙여넣은 텍스트로 추가)</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>[팀원D 조사자료 - 밀키트와 간편식 시장]
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>밀키트 시장은 2024년 기준 약 4조 원 규모로 성장했다.
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>대학생 대상 설문에서 주 2회 이상 밀키트를 이용한다는 응답이 38%였다.
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>밀키트 1인분 평균 가격은 4,000~6,000원으로 외식 대비 50% 이상 저렴하다.
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>다만 직접 요리 대비 비용 효율은 떨어진다.
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>영양 균형 면에서 밀키트가 편의점 도시락보다 우수하다는 연구 결과가 있다.
+</span></code></pre></div></p>
+<p><strong>1-4.</strong> 4개의 소스가 모두 추가되었는지 확인합니다. 소스 패널에 4개의 항목이 보여야 합니다.</p>
+<hr />
+<h3 id="step-2">Step 2: 자료 간 중복과 차이점 분석하기 🔍<a class="headerlink" href="#step-2" title="Permanent link">&para;</a></h3>
+<p>모든 자료가 업로드되었으니, 이제 AI에게 <strong>전체를 조감</strong>하게 합니다.</p>
+<p><strong>2-1. 공통점과 차이점 분석 프롬프트</strong></p>
+<p>채팅창에 다음을 입력하세요:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>4명의 팀원이 조사한 자료를 모두 검토하고 다음을 정리해줘:
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>1. 공통적으로 언급된 내용 (중복 사항)
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>2. 서로 다른 관점이나 상반된 주장
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>3. 각 팀원 자료의 고유한 기여 (다른 사람이 다루지 않은 내용)
+</span></code></pre></div>
+<blockquote>
+<p>🔍 <strong>살펴볼 포인트</strong>: AI의 응답에서 "평균 식비" 수치가 여러 소스에서 반복 언급된다는 점, 편의점에 대한 C와 A의 시각 차이 등이 나타나는지 확인하세요.</p>
+</blockquote>
+<p><strong>2-2. 누락된 영역 파악 프롬프트</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>이 자료들을 종합했을 때, &#39;대학생 1인 가구의 효율적인 식생활 전략&#39;이라는
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>주제로 보고서를 쓰려면 추가로 조사가 필요한 영역이 있을까?
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>빠져 있는 관점이나 부족한 데이터를 알려줘.
+</span></code></pre></div>
+<p>AI가 제시하는 빈 영역의 예시:
+- 영양학적 관점 (건강한 식단 구성)
+- 시간 비용 분석 (요리 시간 vs 편의성)
+- 학교 학식/구내식당 활용 방안
+- 학생 대상 할인이나 지원 제도</p>
+<blockquote>
+<p>✨ <strong>이것이 핵심입니다</strong>: 개별 자료만 보면 몰랐던 <strong>전체 그림의 빈틈</strong>을 AI가 찾아줍니다. 이 결과를 팀원들과 공유하면, 누가 추가 조사를 할지 자연스럽게 역할 분담이 됩니다.</p>
+</blockquote>
+<hr />
+<h3 id="step-3">Step 3: 데이터표로 자료 매핑하기 📊<a class="headerlink" href="#step-3" title="Permanent link">&para;</a></h3>
+<p>자료가 분석되었으니, 이제 <strong>구조화된 형태</strong>로 정리합니다.</p>
+<p><strong>3-1. 데이터표 생성 프롬프트</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>각 팀원의 조사 자료를 다음 항목으로 구조화해서 정리해줘:
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>- 담당자
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>- 조사 영역
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>- 핵심 주장 (1~2문장)
+</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>- 주요 데이터/수치
+</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a>- 다른 팀원 자료와의 연결점
+</span><span id="__span-7-8"><a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a>- 보고서에서 활용할 섹션 제안
+</span></code></pre></div>
+<p><strong>3-2. 결과 확인 및 활용</strong></p>
+<p>AI가 생성한 구조화된 정리를 확인하세요. 이 정리가 바로 팀의 <strong>자료 매핑</strong>이 됩니다.</p>
+<div class="mermaid">graph TD
+    A[팀원 A&lt;br/&gt;식비 현황 통계] --&gt; E[보고서 서론&lt;br/&gt;현황 분석]
+    B[팀원 B&lt;br/&gt;절약 실천법] --&gt; F[보고서 본론&lt;br/&gt;절약 방법]
+    C[팀원 C&lt;br/&gt;가격 비교 분석] --&gt; G[보고서 본론&lt;br/&gt;구매처 비교]
+    D[팀원 D&lt;br/&gt;밀키트/간편식] --&gt; H[보고서 본론&lt;br/&gt;간편식 활용]
+    E --&gt; I[보고서 결론&lt;br/&gt;종합 전략 제안]
+    F --&gt; I
+    G --&gt; I
+    H --&gt; I</div>
+<blockquote>
+<p>💡 <strong>팁</strong>: 이 매핑 결과를 팀 카톡이나 슬랙에 공유하면, 모든 팀원이 자기 자료가 전체에서 어떤 위치인지 바로 파악할 수 있습니다.</p>
+</blockquote>
+<hr />
+<h3 id="step-4">Step 4: 보고서 초안 생성하기 📝<a class="headerlink" href="#step-4" title="Permanent link">&para;</a></h3>
+<p>이제 가장 기대되는 단계입니다. 정리된 자료를 바탕으로 <strong>보고서 초안</strong>을 만듭니다.</p>
+<p><strong>4-1. 보고서 구조 지정 프롬프트</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>이 노트북의 모든 자료를 종합하여 다음 구조의 보고서 초안을 작성해줘:
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>제목: 대학생 1인 가구의 효율적인 식생활 전략
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>분량: A4 3~4페이지 수준
+</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a>
+</span><span id="__span-8-6"><a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a>1. 서론: 대학생 1인 가구 식비 현황과 문제 제기
+</span><span id="__span-8-7"><a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a>2. 본론
+</span><span id="__span-8-8"><a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a>   2-1. 식비 지출 패턴 분석 (팀원 A, B 자료 중심)
+</span><span id="__span-8-9"><a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a>   2-2. 구매처별 비용-효율 비교 (팀원 C 자료 중심)
+</span><span id="__span-8-10"><a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a>   2-3. 간편식과 밀키트의 역할 (팀원 D 자료 중심)
+</span><span id="__span-8-11"><a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a>3. 결론: 상황별 맞춤 식생활 전략 제안
+</span><span id="__span-8-12"><a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a>
+</span><span id="__span-8-13"><a id="__codelineno-8-13" name="__codelineno-8-13" href="#__codelineno-8-13"></a>각 섹션에서 근거가 되는 자료의 출처를 명시해줘.
+</span></code></pre></div>
+<p><strong>4-2. 생성된 초안 검토하기</strong></p>
+<p>AI가 만든 초안을 읽으며 다음을 체크하세요:
+- ✅ 4명의 자료가 골고루 반영되었는가?
+- ✅ 주장에 대한 근거(수치, 데이터)가 포함되었는가?
+- ✅ 논리적 흐름이 자연스러운가?
+- ✅ 중복된 내용 없이 깔끔하게 정리되었는가?</p>
+<p><strong>4-3. 부족한 부분 보완 요청</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>위 초안에서 결론 부분을 더 구체화해줘.
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>&#39;예산별 추천 전략&#39;을 추가해서 월 20만 원, 30만 원, 40만 원
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a>예산 구간별로 실천 가능한 식생활 전략을 제안해줘.
+</span></code></pre></div>
+<hr />
+<h3 id="step-5">Step 5: 역할 분담과 협업 전략 세우기 🤝<a class="headerlink" href="#step-5" title="Permanent link">&para;</a></h3>
+<p>보고서 초안이 나왔으니, 이제 팀원별로 <strong>누가 어떤 부분을 다듬을지</strong> 정합니다.</p>
+<p><strong>5-1. 역할 분담 프롬프트</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>보고서 초안을 기반으로 팀원 4명의 역할 분담을 제안해줘.
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>각 팀원의 원래 조사 영역과 전문성을 고려해서,
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a>- 누가 어떤 섹션의 수정/보완을 맡을지
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a>- 추가 조사가 필요한 부분은 누가 담당할지
+</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a>- 최종 편집과 발표 준비는 어떻게 나눌지
+</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a>구체적으로 알려줘.
+</span></code></pre></div>
+<p><strong>5-2. 노트북 공유 설정</strong> (실제 팀 협업 시)</p>
+<p>NotebookLM에서 노트북을 공유하는 방법:
+1. 노트북 상단의 <strong>공유</strong> 버튼 클릭
+2. 팀원들의 Google 이메일 주소 입력
+3. 권한을 <strong>"편집자"</strong>로 설정 (소스 추가 및 채팅 가능)
+4. 공유 완료!</p>
+<blockquote>
+<p>⚠️ <strong>주의</strong>: 2024년 기준 NotebookLM의 공유 기능은 Google Workspace 계정에서 가장 안정적으로 작동합니다. 학교에서 제공하는 Google 계정을 사용하는 것을 권장합니다.</p>
+</blockquote>
+<hr />
+<h3 id="step-6">Step 6: 최종 점검과 품질 높이기 ✨<a class="headerlink" href="#step-6" title="Permanent link">&para;</a></h3>
+<p>마지막으로, 완성된 결과물의 품질을 AI와 함께 점검합니다.</p>
+<p><strong>6-1. 보고서 품질 점검 프롬프트</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>완성된 보고서 초안을 다음 기준으로 평가하고 개선점을 알려줘:
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a>
+</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a>1. 논리적 일관성: 서론-본론-결론의 흐름이 매끄러운가?
+</span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a>2. 근거의 충분성: 각 주장에 데이터나 출처가 뒷받침되는가?
+</span><span id="__span-11-5"><a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a>3. 균형성: 특정 관점에 치우치지 않았는가?
+</span><span id="__span-11-6"><a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a>4. 실용성: 독자(대학생)가 실제로 활용할 수 있는 내용인가?
+</span></code></pre></div>
+<p><strong>6-2. 결과물 내보내기</strong></p>
+<p>검토가 끝나면 최종 텍스트를 복사하여 Google Docs, Word 등에 옮겨 팀원들과 함께 마무리 편집을 진행합니다.</p>
+<hr />
+<h2 id="_7">📝 전체 프롬프트 모음<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h2>
+<p>이번 실습에서 사용한 핵심 프롬프트를 정리합니다. 복사해서 바로 사용하세요.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>[프롬프트 1: 중복/차이점 분석]
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>4명의 팀원이 조사한 자료를 모두 검토하고 다음을 정리해줘:
+</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a>1. 공통적으로 언급된 내용 (중복 사항)
+</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a>2. 서로 다른 관점이나 상반된 주장
+</span><span id="__span-12-5"><a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a>3. 각 팀원 자료의 고유한 기여
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>[프롬프트 2: 빈 영역 파악]
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>이 자료들을 종합했을 때, [프로젝트 주제]로 보고서를 쓰려면
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a>추가로 조사가 필요한 영역이 있을까?
+</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a>빠져 있는 관점이나 부족한 데이터를 알려줘.
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>[프롬프트 3: 데이터표 생성]
+</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>각 팀원의 조사 자료를 다음 항목으로 구조화해서 정리해줘:
+</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>- 담당자 / 조사 영역 / 핵심 주장 / 주요 데이터
+</span><span id="__span-14-4"><a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a>- 다른 팀원 자료와의 연결점 / 보고서 활용 섹션
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>[프롬프트 4: 보고서 초안]
+</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a>이 노트북의 모든 자료를 종합하여 다음 구조의 보고서 초안을 작성해줘:
+</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a>[구조와 요구사항 상세 기술]
+</span><span id="__span-15-4"><a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a>각 섹션에서 근거가 되는 자료의 출처를 명시해줘.
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>[프롬프트 5: 역할 분담]
+</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a>보고서 초안을 기반으로 팀원 N명의 역할 분담을 제안해줘.
+</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>각 팀원의 원래 조사 영역과 전문성을 고려해서 구체적으로 알려줘.
+</span></code></pre></div>
+<hr />
+<h2 id="_8">⚠️ 자주 하는 실수<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h2>
+<p><strong>실수 1: 자료를 하나의 소스에 몰아넣기</strong> 🚫</p>
+<p>팀원 4명의 자료를 하나의 텍스트에 복사-붙여넣기 하면, AI가 <strong>누구의 자료인지 구분하지 못합니다</strong>. 반드시 팀원별로 <strong>별도의 소스</strong>로 추가하세요. 소스 이름에 <code>[팀원A]</code>, <code>[팀원B]</code>처럼 표시하면 더 좋습니다.</p>
+<p><strong>실수 2: AI 초안을 그대로 제출하기</strong> 🚫</p>
+<p>NotebookLM이 만든 보고서 초안은 말 그대로 <strong>'초안'</strong>입니다. 팀원들이 반드시 직접 읽고, 자기 담당 부분의 정확성을 확인하고, 팀의 관점과 목소리를 더해야 합니다. AI는 자료를 구조화해주는 것이지, 팀의 고유한 분석과 인사이트를 대신해주지 않습니다.</p>
+<p><strong>실수 3: 빈 영역을 무시하고 넘어가기</strong> 🚫</p>
+<p>AI가 "이런 관점이 빠져 있다"고 알려줬을 때, "시간 없으니 패스"하면 결과물의 완성도가 크게 떨어집니다. 모든 빈 영역을 채울 필요는 없지만, 보고서에 <strong>"본 보고서에서는 ○○은 다루지 않았으며, 향후 연구 과제로 남긴다"</strong>라고 명시하는 것만으로도 훨씬 전문적인 보고서가 됩니다.</p>
+<p><strong>실수 4: 공유 없이 혼자 작업하기</strong> 🚫</p>
+<p>NotebookLM에서 정리한 내용을 팀원에게 공유하지 않으면, 결국 "한 명이 다 했네"가 됩니다. 노트북 공유 기능을 활용하거나, 최소한 AI와의 대화 결과를 팀 채팅방에 공유하세요.</p>
+<hr />
+<h2 id="_9">✅ 스스로 점검하기<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h2>
+<p>아래 항목을 하나씩 체크하며 이번 학습을 점검해보세요.</p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 팀원별 자료를 <strong>별도의 소스</strong>로 구분하여 하나의 노트북에 추가했다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> AI에게 <strong>중복 사항과 차이점</strong> 분석을 요청하고, 결과를 이해했다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> AI가 찾아준 <strong>빈 영역(누락된 관점)</strong>이 무엇인지 파악했다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>데이터표 형식</strong>으로 자료를 구조화하는 프롬프트를 실행해보았다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 보고서 <strong>구조를 지정</strong>하여 초안 생성을 요청해보았다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 생성된 초안이 <strong>그대로 제출할 수 있는 것이 아니라</strong> 팀의 검토와 보완이 필요하다는 것을 이해했다</li>
+</ul>
+<hr />
+<h2 id="_10">🚀 더 해보기<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h2>
+<p><strong>도전 과제 1: 실제 팀 프로젝트에 적용하기</strong></p>
+<p>현재 진행 중인 팀 과제가 있다면, 팀원들의 자료를 NotebookLM에 모아 이번 장의 프로세스를 적용해보세요. 팀원들에게 "이런 도구가 있는데 한번 써볼까?"라고 제안하면 대부분 긍정적으로 반응합니다 😊</p>
+<p><strong>도전 과제 2: 자료 품질 등급 매기기</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>각 소스 자료의 신뢰도를 다음 기준으로 평가해줘:
+</span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a>- 출처의 공신력 (공공기관 &gt; 언론 &gt; 블로그)
+</span><span id="__span-17-3"><a id="__codelineno-17-3" name="__codelineno-17-3" href="#__codelineno-17-3"></a>- 데이터의 최신성 (최근 1년 이내인지)
+</span><span id="__span-17-4"><a id="__codelineno-17-4" name="__codelineno-17-4" href="#__codelineno-17-4"></a>- 근거의 구체성 (수치가 있는지, 출처가 명시되어 있는지)
+</span></code></pre></div>
+<p>이 프롬프트를 사용하면 팀의 자료 중 <strong>어떤 것이 가장 신뢰할 만한지</strong>, 어떤 자료의 근거가 약한지 파악할 수 있습니다.</p>
+<p><strong>도전 과제 3: 발표 대본까지 만들어보기</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>보고서 내용을 10분 분량의 팀 발표 대본으로 바꿔줘.
+</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>4명이 각 2.5분씩 나눠서 발표한다고 가정하고,
+</span><span id="__span-18-3"><a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a>각 발표자의 파트와 전환 멘트를 포함해줘.
+</span></code></pre></div>
+<hr />
+<h2 id="_11">🔗 다음 장으로<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h2>
+<p>이번 장에서는 <strong>팀의 자료를 모으고, 분석하고, 하나의 결과물로 통합</strong>하는 과정을 배웠습니다. NotebookLM이 퍼즐의 전체 그림을 보여주는 역할을 한다는 것, 그리고 AI의 결과물은 항상 팀의 검토와 보완이 필요하다는 것을 기억하세요.</p>
+<p>다음 장에서는 <strong>발표 자료 만들기</strong>를 다룹니다. 이번 장에서 만든 보고서를 기반으로, 청중을 사로잡는 발표 슬라이드와 대본을 AI와 함께 만드는 방법을 배우겠습니다. 팀 프로젝트의 마지막 관문인 발표, 함께 정복해봅시다! 🎤</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  맨위로
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.indexes", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\ud074\ub9bd\ubcf4\ub4dc\uc5d0 \ubcf5\uc0ac\ub428", "clipboard.copy": "\ud074\ub9bd\ubcf4\ub4dc\ub85c \ubcf5\uc0ac", "search.result.more.one": "\uc774 \ubb38\uc11c\uc5d0\uc11c 1\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.more.other": "\uc774 \ubb38\uc11c\uc5d0\uc11c #\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.none": "\uac80\uc0c9\uc5b4\uc640 \uc77c\uce58\ud558\ub294 \ubb38\uc11c\uac00 \uc5c6\uc2b5\ub2c8\ub2e4", "search.result.one": "1\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.other": "#\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.placeholder": "\uac80\uc0c9\uc5b4\ub97c \uc785\ub825\ud558\uc138\uc694", "search.result.term.missing": "\ud3ec\ud568\ub418\uc9c0 \uc54a\uc740 \uac80\uc0c9\uc5b4", "select.version": "\ubc84\uc804 \uc120\ud0dd"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+        <script src="../javascripts/title-link.js"></script>
+      
+    
+  </body>
+</html>
